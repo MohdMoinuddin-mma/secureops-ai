@@ -1,0 +1,12 @@
+[logger]
+level = "error"
+messageFormat = "%(message)s"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = false
+
+[runner]
+fastReruns = true

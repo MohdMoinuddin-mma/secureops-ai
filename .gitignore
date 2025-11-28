@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment Variables
+.env
+*.env
+!.env.example
+
+# Logs
+*.log
+orchestrator.log
+
+# Test Results
+.pytest_cache/
+.coverage
+htmlcov/
+test_results.json
+complete_test_results.json
+
+# Data Files (sensitive)
+data/historical_incidents.json
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Other
+*.bak
+*.tmp
+.cache/
